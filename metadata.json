@@ -1,0 +1,6 @@
+{
+  "name": "LIRA Voice AI",
+  "description": "Literacy Intervention & Reading Assessment using AI for bilingual schools and neurodivergent students.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
